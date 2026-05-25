@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Samir Patel | Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+    }
+
+    /* Navbar */
+    nav{
+      width:100%;
+      padding:20px 10%;
+      background:#111827;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:fixed;
+      top:0;
+      z-index:1000;
+    }
+
+    nav h1{
+      color:#38bdf8;
+      font-size:28px;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:25px;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#38bdf8;
+    }
+
+    /* Hero Section */
+    .hero{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:0 10%;
+      gap:50px;
+      background:linear-gradient(to right,#0f172a,#1e293b);
+    }
+
+    .hero-text h2{
+      font-size:50px;
+      margin-bottom:10px;
+    }
+
+    .hero-text span{
+      color:#38bdf8;
+    }
+
+    .hero-text p{
+      margin-top:15px;
+      line-height:1.7;
+      color:#cbd5e1;
+      font-size:18px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      padding:12px 25px;
+      background:#38bdf8;
+      color:#0f172a;
+      text-decoration:none;
+      border-radius:8px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#0ea5e9;
+      transform:scale(1.05);
+    }
+
+    .hero img{
+      width:300px;
+      border-radius:50%;
+      border:5px solid #38bdf8;
+      box-shadow:0 0 30px #38bdf8;
+    }
+
+    /* Sections */
+    section{
+      padding:100px 10%;
+    }
+
+    .title{
+      text-align:center;
+      font-size:40px;
+      margin-bottom:40px;
+      color:#38bdf8;
+    }
+
+    /* About */
+    .about p{
+      text-align:center;
+      line-height:1.8;
+      color:#cbd5e1;
+      max-width:800px;
+      margin:auto;
+      font-size:18px;
+    }
+
+    /* Skills */
+    .skills-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:20px;
+    }
+
+    .skill-box{
+      background:#1e293b;
+      padding:30px;
+      text-align:center;
+      border-radius:12px;
+      transition:0.3s;
+    }
+
+    .skill-box:hover{
+      transform:translateY(-10px);
+      background:#334155;
+    }
+
+    .skill-box h3{
+      color:#38bdf8;
+      margin-bottom:10px;
+    }
+
+    /* Projects */
+    .projects-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:25px;
+    }
+
+    .project-card{
+      background:#1e293b;
+      padding:25px;
+      border-radius:15px;
+      transition:0.3s;
+    }
+
+    .project-card:hover{
+      transform:scale(1.03);
+    }
+
+    .project-card h3{
+      color:#38bdf8;
+      margin-bottom:10px;
+    }
+
+    .project-card p{
+      color:#cbd5e1;
+      line-height:1.6;
+    }
+
+    /* Contact */
+    .contact{
+      text-align:center;
+    }
+
+    .contact p{
+      margin:10px 0;
+      color:#cbd5e1;
+      font-size:18px;
+    }
+
+    footer{
+      background:#111827;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+      color:#94a3b8;
+    }
+
+    /* Responsive */
+    @media(max-width:900px){
+
+      .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+        padding-top:120px;
+      }
+
+      .hero img{
+        width:220px;
+      }
+
+      .hero-text h2{
+        font-size:38px;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>Samir Patel</h1>
+
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+
+    <div class="hero-text">
+      <h2>Hello, I'm <span>Samir Patel</span></h2>
+
+      <h3>AI & ML Enthusiast | Future Software Engineer</h3>
+
+      <p>
+        I am passionate about Artificial Intelligence,
+        Machine Learning, Web Development and Robotics.
+        I love building modern and creative projects.
+      </p>
+
+      <a href="#contact" class="btn">Contact Me</a>
+    </div>
+
+    <img src="IMG_20220130_073251.jpg" alt="Profile Image">
+
+  </section>
+
+  <!-- About -->
+  <section id="about">
+
+    <h2 class="title">About Me</h2>
+
+    <div class="about">
+      <p>
+        I am a student who is learning programming,
+        AI/ML, DSA, Web Development and Robotics.
+        My goal is to become a skilled AI Engineer and
+        create innovative technology projects in future.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+
+    <h2 class="title">My Skills</h2>
+
+    <div class="skills-container">
+
+      <div class="skill-box">
+        <h3>HTML & CSS</h3>
+        <p>Modern responsive website design.</p>
+      </div>
+
+      <div class="skill-box">
+        <h3>JavaScript</h3>
+        <p>Interactive web applications.</p>
+      </div>
+
+      <div class="skill-box">
+        <h3>Python</h3>
+        <p>AI, ML and automation projects.</p>
+      </div>
+
+      <div class="skill-box">
+        <h3>C++</h3>
+        <p>DSA and problem solving.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+
+    <h2 class="title">Projects</h2>
+
+    <div class="projects-container">
+
+      <div class="project-card">
+        <h3>AI Chatbot</h3>
+        <p>
+          Created a smart chatbot using Python and AI concepts.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>
+          Designed a responsive portfolio website using HTML and CSS.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Attendance System</h3>
+        <p>
+          Built a student attendance project using programming concepts.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+
+    <h2 class="title">Contact Me</h2>
+
+    <div class="contact">
+      <p>Email: samirpatel032007@gmail.com</p>
+      <p>Phone: +91 9157592609</p>
+      <p>Location: basu,TA:Vadgam,Dist:Banaskantha,palanpur 385001, Gujarat</p>
+
+      <a href="#" class="btn">Download Resume</a>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Samir Patel | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
